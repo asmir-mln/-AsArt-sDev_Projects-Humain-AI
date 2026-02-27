@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Pytest
+.pytest_cache/
+
+# Learning_Log generated data (keep README, ignore JSON)
+Learning_Log/apprentissages.json
